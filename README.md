@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Palmira-Callahan67 🏔️
 
-<!--
-**Palmira-Callahan67/Palmira-Callahan67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · OCaml
 
-Here are some ideas to get you started:
+> Good morning! I'm a security engineer who enjoys puzzles. Conversational Polish. Experimenting with local LLMs. 🔥
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a machine learning engineer. Shipping things that work. Based in Copenhagen Denmark.
+
+**What are you working on right now?**
+Exploring developer tooling; Learning Lua and Scala; Building a parser for an obscure format.
+
+**What do you work with?**
+`Python & FastAPI` · `Scala` · `Ruby` · `Julia` · `C & Linux`.
